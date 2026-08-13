@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy — Lumina Gates</title>
+<style>
+  :root {
+    --bg: #f6f6fb;
+    --surface: #ececf6;
+    --ink: #17162a;
+    --ink-soft: #55536c;
+    --accent: #2e2766;
+    --gold: #8b650f;
+    --rule: #dcdaea;
+    --link: #2e2766;
+    --focus: #6a5acd;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0a0a13;
+      --surface: #131320;
+      --ink: #ece9f7;
+      --ink-soft: #a7a3c2;
+      --accent: #d9b451;
+      --gold: #d9b451;
+      --rule: #262338;
+      --link: #d9b451;
+      --focus: #d9b451;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0a0a13;
+    --surface: #131320;
+    --ink: #ece9f7;
+    --ink-soft: #a7a3c2;
+    --accent: #d9b451;
+    --gold: #d9b451;
+    --rule: #262338;
+    --link: #d9b451;
+    --focus: #d9b451;
+  }
+
+  * { box-sizing: border-box; }
+  html { text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, "Segoe UI", "Helvetica Neue", Roboto, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  .page {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+
+  /* ── Masthead ─────────────────────────────────────────── */
+  .masthead { margin-bottom: 48px; }
+  .eyebrow {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin: 0 0 14px;
+  }
+  h1 {
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Noto Serif", serif;
+    font-weight: 500;
+    font-size: clamp(32px, 5vw, 42px);
+    letter-spacing: 0.01em;
+    line-height: 1.15;
+    margin: 0 0 4px;
+    text-wrap: balance;
+  }
+  .subtitle {
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Noto Serif", serif;
+    font-style: italic;
+    font-size: 18px;
+    color: var(--ink-soft);
+    margin: 0 0 22px;
+  }
+  .rule {
+    width: 64px;
+    height: 2px;
+    background: var(--gold);
+    border: none;
+    margin: 0 0 22px;
+  }
+  .meta {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 6px 16px;
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    max-width: 480px;
+  }
+  .meta dt { font-weight: 600; color: var(--ink); }
+  .meta dd { margin: 0; }
+
+  .lede {
+    margin-top: 28px;
+    padding: 18px 20px;
+    background: var(--surface);
+    border-left: 3px solid var(--gold);
+    border-radius: 4px;
+    font-size: 15px;
+    color: var(--ink-soft);
+  }
+  .lede strong { color: var(--ink); }
+
+  /* ── Nav ──────────────────────────────────────────────── */
+  nav.toc {
+    margin: 40px 0 48px;
+    padding: 20px 22px;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    background: var(--surface);
+  }
+  nav.toc p {
+    margin: 0 0 10px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  nav.toc ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    columns: 2;
+    column-gap: 24px;
+    font-size: 14px;
+  }
+  nav.toc li { break-inside: avoid; margin-bottom: 7px; }
+  nav.toc a { color: var(--ink); text-decoration: none; }
+  nav.toc a:hover { color: var(--link); text-decoration: underline; }
+  nav.toc .n { color: var(--gold); font-variant-numeric: tabular-nums; margin-right: 6px; }
+
+  /* ── Sections ─────────────────────────────────────────── */
+  section { padding: 30px 0; border-top: 1px solid var(--rule); }
+  section:first-of-type { border-top: none; }
+
+  h2 {
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Noto Serif", serif;
+    font-weight: 500;
+    font-size: 22px;
+    letter-spacing: 0.01em;
+    margin: 0 0 14px;
+    text-wrap: balance;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+  h2 .n {
+    font-family: -apple-system, "Segoe UI", Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--gold);
+    font-variant-numeric: tabular-nums;
+  }
+  h3 {
+    font-size: 15px;
+    font-weight: 700;
+    margin: 22px 0 8px;
+    color: var(--ink);
+  }
+  p { margin: 0 0 14px; max-width: 65ch; }
+  ul, ol.plain { margin: 0 0 14px; padding-left: 22px; max-width: 65ch; }
+  li { margin-bottom: 7px; }
+  strong { font-weight: 700; }
+
+  .callout {
+    margin: 16px 0;
+    padding: 14px 16px;
+    background: var(--surface);
+    border-radius: 6px;
+    font-size: 14.5px;
+    color: var(--ink-soft);
+  }
+  .callout strong { color: var(--ink); }
+
+  .not-collected {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 4px 0 16px;
+    padding: 0;
+    list-style: none;
+  }
+  .not-collected li {
+    margin: 0;
+    font-size: 13px;
+    padding: 5px 12px;
+    border: 1px solid var(--rule);
+    border-radius: 20px;
+    color: var(--ink-soft);
+  }
+
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+    margin: 4px 0 16px;
+  }
+  .table-wrap { overflow-x: auto; margin-bottom: 16px; }
+  table.data-table th, table.data-table td {
+    text-align: left;
+    padding: 9px 12px;
+    border-bottom: 1px solid var(--rule);
+    vertical-align: top;
+  }
+  table.data-table th {
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    font-weight: 600;
+  }
+
+  /* ── Footer ───────────────────────────────────────────── */
+  footer {
+    margin-top: 48px;
+    padding-top: 28px;
+    border-top: 1px solid var(--rule);
+    font-size: 13.5px;
+    color: var(--ink-soft);
+  }
+  footer .brand {
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Noto Serif", serif;
+    font-size: 17px;
+    color: var(--ink);
+    margin-bottom: 4px;
+  }
+  footer p { max-width: none; margin-bottom: 6px; }
+
+  @media (max-width: 640px) {
+    .page { padding: 40px 18px 72px; }
+    nav.toc ol { columns: 1; }
+    .meta { grid-template-columns: 1fr; }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    a { transition: text-decoration-thickness 0.12s ease; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <p class="eyebrow">Privacy Policy</p>
+    <h1>Lumina Gates</h1>
+    <p class="subtitle">A gates &amp; mandalas meditation experience</p>
+    <hr class="rule" />
+    <dl class="meta">
+      <dt>Applies to</dt><dd>The Lumina Gates Android app, package name <strong>com.luminagates.app</strong>, published on Google Play</dd>
+      <dt>Developer</dt><dd>Yossef Shoshani</dd>
+      <dt>Contact</dt><dd><a href="mailto:yossish56@gmail.com">yossish56@gmail.com</a></dd>
+      <dt>Effective</dt><dd>August 13, 2026</dd>
+    </dl>
+    <div class="lede">
+      <strong>In short:</strong> Lumina Gates has no sign-up, no login, and no user accounts. It does not collect
+      your name, email, or contacts. The only data it handles beyond your device is what's strictly necessary to
+      verify a one-time Google Play purchase and unlock the content you paid for.
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Table of contents">
+    <p>On this page</p>
+    <ol>
+      <li><a href="#collect"><span class="n">1</span>Information we collect</a></li>
+      <li><a href="#billing"><span class="n">2</span>Google Play Billing</a></li>
+      <li><a href="#verification"><span class="n">3</span>Server-side purchase verification</a></li>
+      <li><a href="#supabase"><span class="n">4</span>Supabase &amp; backend services</a></li>
+      <li><a href="#sharing"><span class="n">5</span>Data sharing &amp; third parties</a></li>
+      <li><a href="#security"><span class="n">6</span>Data security</a></li>
+      <li><a href="#retention"><span class="n">7</span>Data retention &amp; deletion</a></li>
+      <li><a href="#rights"><span class="n">8</span>Your rights</a></li>
+      <li><a href="#children"><span class="n">9</span>Children's privacy</a></li>
+      <li><a href="#intl"><span class="n">10</span>International data</a></li>
+      <li><a href="#changes"><span class="n">11</span>Changes to this policy</a></li>
+      <li><a href="#contact"><span class="n">12</span>Contact us</a></li>
+    </ol>
+  </nav>
+
+  <section id="collect">
+    <h2><span class="n">01</span>Information we collect</h2>
+    <p>
+      Lumina Gates does not have a registration or login system. There is no username, password, or user
+      profile anywhere in the app. Most of what the app does — browsing gates, portals, and mandalas, and
+      running the meditation timer — happens entirely on your device and involves no personal data at all.
+    </p>
+    <h3>We do not collect</h3>
+    <ul class="not-collected">
+      <li>Name or email address</li>
+      <li>Contacts</li>
+      <li>Precise or approximate location</li>
+      <li>Photos, camera, or microphone access</li>
+      <li>Advertising ID</li>
+      <li>Payment card or bank details</li>
+    </ul>
+    <h3>What the app stores on your device only</h3>
+    <p>The following stays on your device and is never transmitted to us:</p>
+    <ul>
+      <li><strong>Favorites</strong> — the gates, portals, and mandalas you've saved.</li>
+      <li><strong>Viewed-content markers</strong> — which items you've already opened, used only to stop showing you a "New" badge you've already seen.</li>
+      <li><strong>Unlock status</strong> — a cached record of whether you've purchased the premium content, kept so the app works instantly and offline; see <a href="#verification">§3</a> for how it's actually verified.</li>
+    </ul>
+    <p>
+      Uninstalling the app, or clearing its storage in your device's Settings, removes all of this immediately.
+    </p>
+    <h3>If you choose to contact us</h3>
+    <p>
+      The in-app Feedback form opens your own device's email app with a message pre-filled — it does not send
+      anything through our servers. Whether you actually send that email, and what your email app or provider
+      does with it, is entirely up to you and them, governed by your own email provider's privacy policy.
+    </p>
+    <h3>Fonts</h3>
+    <p>
+      The app's typography is served through Google Fonts, which may load font files from Google's servers as
+      part of normal app operation. See Google's own privacy policy for how that connection is handled.
+    </p>
+  </section>
+
+  <section id="billing">
+    <h2><span class="n">02</span>Google Play Billing</h2>
+    <p>
+      Lumina Gates includes free content and one piece of paid content: a single, permanent unlock for five
+      premium meditation categories, purchased once with no recurring charge or subscription.
+    </p>
+    <p>
+      That purchase is handled entirely by <strong>Google Play's billing system</strong>. When you tap
+      "Unlock," Google — not Lumina Gates — presents the payment screen, processes the transaction, and stores
+      your payment method. We never see, receive, or store your card number, bank details, or billing address.
+      Google Play's own handling of that information is governed by
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>
+      and the <a href="https://play.google.com/intl/en_us/about/play-terms/" target="_blank" rel="noopener">Google Play Terms of Service</a>.
+    </p>
+    <p>
+      What the app does receive from Google Play after a purchase is a <strong>purchase token</strong> and a
+      <strong>product ID</strong> — technical identifiers used only to confirm the purchase is genuine, described
+      next.
+    </p>
+  </section>
+
+  <section id="verification">
+    <h2><span class="n">03</span>Server-side purchase verification</h2>
+    <p>
+      To make sure a purchase is real — and can't be faked by tampering with the app — Lumina Gates verifies
+      every purchase against Google directly, rather than trusting the app's own word for it.
+    </p>
+    <ol class="plain">
+      <li>After a purchase (or when restoring one on a new device), the app sends the purchase token and product ID to our backend function.</li>
+      <li>That function calls the <strong>Google Play Developer API</strong>, server-to-server, to confirm the token is genuine and the purchase is in a valid, paid state.</li>
+      <li>Once confirmed, the function acknowledges the purchase with Google and records the verification outcome.</li>
+      <li>Only then does the app unlock the premium content.</li>
+    </ol>
+    <p>
+      A purchase that Google reports as pending, canceled, or invalid never unlocks anything.
+    </p>
+    <div class="callout">
+      <strong>Restore Purchases</strong> uses this exact same verification step. Google Play itself already
+      knows which purchases belong to your Google account, on any device — we simply re-confirm that purchase
+      with Google each time, the same way as a first-time purchase.
+    </div>
+  </section>
+
+  <section id="supabase">
+    <h2><span class="n">04</span>Supabase &amp; backend services</h2>
+    <p>
+      Lumina Gates uses <strong>Supabase</strong> (supabase.com) as its backend, for two distinct purposes:
+    </p>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>Purpose</th><th>What's stored</th><th>Linked to you?</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>App content</td>
+            <td>Public gate, portal, and mandala text and imagery</td>
+            <td>No — read anonymously, the same for every user</td>
+          </tr>
+          <tr>
+            <td>Purchase verification record (§3)</td>
+            <td>Purchase token, product ID, package name, order ID, purchase state, acknowledgement status, and the verification timestamp</td>
+            <td>No — indexed only by the purchase token Google Play issues, not by your name, email, or any account</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      There are no user accounts inside Supabase for this app. The purchase-verification record is written and
+      read only by a server-side function using a private key that never leaves our backend — the app itself
+      has no direct access to that table, and neither does the public.
+    </p>
+  </section>
+
+  <section id="sharing">
+    <h2><span class="n">05</span>Data sharing &amp; third parties</h2>
+    <p>We work with the following third-party services to operate the app. We do not sell your data, and we do not share any data with advertisers or data brokers.</p>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>Service</th><th>Role</th><th>Their policy</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Google Play</td>
+            <td>Billing, purchase verification (Google Play Developer API)</td>
+            <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td>
+          </tr>
+          <tr>
+            <td>Supabase</td>
+            <td>Backend hosting for app content and purchase records</td>
+            <td><a href="https://supabase.com/privacy" target="_blank" rel="noopener">supabase.com/privacy</a></td>
+          </tr>
+          <tr>
+            <td>Google Fonts</td>
+            <td>Delivers the app's typefaces</td>
+            <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The app does not integrate any analytics, advertising, or crash-reporting SDKs.</p>
+  </section>
+
+  <section id="security">
+    <h2><span class="n">06</span>Data security</h2>
+    <ul>
+      <li>All communication with our backend uses HTTPS/TLS encryption in transit.</li>
+      <li>The purchase-verification table is protected by row-level security with no public access rules at all — it can only be read or written by our server-side function, using a private key that is never included in the app itself.</li>
+      <li>Purchase verification calls the Google Play Developer API server-to-server, so your purchase token is never exposed to the public internet beyond that trusted call.</li>
+    </ul>
+    <p>No method of transmission or storage is ever 100% secure. If you believe you've found a security issue, please contact us using the details in <a href="#contact">§12</a>.</p>
+  </section>
+
+  <section id="retention">
+    <h2><span class="n">07</span>Data retention &amp; deletion</h2>
+    <h3>On your device</h3>
+    <p>
+      Favorites, viewed-content markers, and cached unlock status remain on your device until you uninstall
+      the app or clear its storage yourself — entirely within your control, at any time.
+    </p>
+    <h3>On our backend</h3>
+    <p>
+      Purchase verification records are kept for as long as reasonably needed to support your purchase (for
+      example, if Restore Purchases needs to re-confirm it later) and to meet standard financial record-keeping
+      practice. Because these records are deliberately not linked to your name or email, we can only locate a
+      specific record if you provide the associated order ID or purchase token when requesting its removal —
+      contact us at <a href="#contact">§12</a> and we'll act on it.
+    </p>
+    <p>
+      Your Google Play purchase history itself is retained by Google under its own policies and is visible to
+      you directly in your Google Play account, independent of anything we do.
+    </p>
+  </section>
+
+  <section id="rights">
+    <h2><span class="n">08</span>Your rights</h2>
+    <p>Depending on where you live, you may have rights to access, correct, or delete personal data held about you (for example, under GDPR or CCPA). In practice, for Lumina Gates that means:</p>
+    <ul>
+      <li><strong>Device-held data</strong> (favorites, viewed markers, unlock cache) — delete anytime by clearing app storage or uninstalling, no request needed.</li>
+      <li><strong>Purchase verification records</strong> — email us with your order ID or purchase token and we will locate and delete the corresponding record, unless we're legally required to retain it.</li>
+      <li><strong>Billing history</strong> — managed directly through your Google Play account, outside of our control.</li>
+    </ul>
+    <p>To exercise any of these, contact us at the address in <a href="#contact">§12</a>.</p>
+  </section>
+
+  <section id="children">
+    <h2><span class="n">09</span>Children's privacy</h2>
+    <p>
+      Lumina Gates is not directed at children under 13 and we do not knowingly collect personal information
+      from anyone under that age. If you believe a child has provided us with personal information, contact us
+      and we will remove it promptly.
+    </p>
+  </section>
+
+  <section id="intl">
+    <h2><span class="n">10</span>International data</h2>
+    <p>
+      Our backend infrastructure (Supabase) processes data in its hosted regions. Where data is transferred
+      internationally, we rely on our provider's standard safeguards for cross-border data transfer. Given how
+      little personal data this app handles in the first place, the practical impact of this is minimal.
+    </p>
+  </section>
+
+  <section id="changes">
+    <h2><span class="n">11</span>Changes to this policy</h2>
+    <p>
+      If this policy changes, the updated version will be posted at this same URL with a revised "Effective"
+      date above. We encourage checking back periodically. Continued use of the app after a change constitutes
+      acceptance of the updated policy.
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2><span class="n">12</span>Contact us</h2>
+    <p>Questions, requests, or concerns about this policy or your data:</p>
+    <p>
+      <strong>Yossef Shoshani</strong><br />
+      <a href="mailto:yossish56@gmail.com">yossish56@gmail.com</a>
+    </p>
+  </section>
+
+  <footer>
+    <p class="brand">Lumina Gates</p>
+    <p>This Privacy Policy applies specifically to the Lumina Gates Android application, package name <strong>com.luminagates.app</strong>, distributed on Google Play.</p>
+    <p>© 2026 Yossef Shoshani. Last updated August 13, 2026.</p>
+  </footer>
+
+</div>
+</body>
+</html>
