@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Support for Lumina Gates on Android and iOS: contact, Premium purchase and restoring purchases." />
+<title>Support — Lumina Gates</title>
+<style>
+  :root {
+    --bg: #f6f6fb;
+    --surface: #ececf6;
+    --ink: #17162a;
+    --ink-soft: #55536c;
+    --accent: #2e2766;
+    --gold: #8b650f;
+    --rule: #dcdaea;
+    --link: #2e2766;
+    --focus: #6a5acd;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0a0a13;
+      --surface: #131320;
+      --ink: #ece9f7;
+      --ink-soft: #a7a3c2;
+      --accent: #d9b451;
+      --gold: #d9b451;
+      --rule: #262338;
+      --link: #d9b451;
+      --focus: #d9b451;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, "Segoe UI", "Helvetica Neue", Roboto, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  .skip {
+    position: absolute;
+    left: -9999px;
+  }
+  .skip:focus {
+    left: 16px;
+    top: 16px;
+    background: var(--surface);
+    padding: 8px 12px;
+    z-index: 10;
+  }
+
+  .page {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+
+  .masthead { margin-bottom: 40px; }
+  .eyebrow {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin: 0 0 14px;
+  }
+  h1 {
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Noto Serif", serif;
+    font-weight: 500;
+    font-size: clamp(32px, 5vw, 42px);
+    letter-spacing: 0.01em;
+    line-height: 1.15;
+    margin: 0 0 4px;
+  }
+  .subtitle {
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Noto Serif", serif;
+    font-style: italic;
+    font-size: 18px;
+    color: var(--ink-soft);
+    margin: 0 0 22px;
+  }
+  .rule {
+    width: 64px;
+    height: 2px;
+    background: var(--gold);
+    border: none;
+    margin: 0;
+  }
+
+  .contact {
+    margin: 0 0 40px;
+    padding: 20px 22px;
+    background: var(--surface);
+    border-left: 3px solid var(--gold);
+    border-radius: 4px;
+  }
+  .contact p { margin: 0 0 8px; }
+  .contact p:last-child { margin-bottom: 0; }
+  .email {
+    font-size: 19px;
+    font-weight: 600;
+    word-break: break-word;
+  }
+
+  nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    font-size: 15px;
+  }
+
+  section {
+    padding-top: 28px;
+    margin-top: 28px;
+    border-top: 1px solid var(--rule);
+  }
+  h2 {
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Noto Serif", serif;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 1.3;
+    margin: 0 0 12px;
+    color: var(--accent);
+  }
+  h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 22px 0 8px;
+  }
+  p { margin: 0 0 12px; }
+  ul, ol { margin: 0 0 12px; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+
+  .note {
+    font-size: 14.5px;
+    color: var(--ink-soft);
+  }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--rule);
+    font-size: 14px;
+    color: var(--ink-soft);
+  }
+  footer p { margin: 0 0 6px; }
+
+  @media (max-width: 480px) {
+    .page { padding: 36px 18px 72px; }
+    h2 { font-size: 21px; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
+  <header class="masthead">
+    <p class="eyebrow">Support</p>
+    <h1>Lumina Gates</h1>
+    <p class="subtitle">Help for Android and iOS (iPhone and iPad)</p>
+    <hr class="rule" />
+  </header>
+
+  <main id="main">
+    <div class="contact" role="region" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact us</h2>
+      <p>For questions, problems or feedback, email us at:</p>
+      <p class="email"><a href="mailto:luminagates@gmail.com">luminagates@gmail.com</a></p>
+      <p class="note">To help us answer, please tell us whether you use Android or iPhone/iPad, your device model and a short description of the problem.</p>
+    </div>
+
+    <nav aria-label="On this page">
+      <ul>
+        <li><a href="#premium">Premium purchase</a></li>
+        <li><a href="#restore-android">Restore on Android</a></li>
+        <li><a href="#restore-ios">Restore on iPhone and iPad</a></li>
+        <li><a href="#troubleshooting">Troubleshooting</a></li>
+        <li><a href="#refunds">Refunds</a></li>
+        <li><a href="#privacy">Privacy</a></li>
+      </ul>
+    </nav>
+
+    <section id="premium" aria-labelledby="premium-heading">
+      <h2 id="premium-heading">Premium purchase</h2>
+      <p>Lumina Gates offers a <strong>one-time in-app purchase</strong> that unlocks all Premium content in the app. It is not a subscription, so there are no recurring charges.</p>
+      <ul>
+        <li>The price is shown in the app before you buy, in your local currency.</li>
+        <li>Payment is handled by Google Play on Android and by the App Store on iPhone and iPad. We never see or store your payment card details.</li>
+        <li>The app has no sign-up or user account. Your purchase belongs to the Google account or Apple Account you used to buy it.</li>
+      </ul>
+      <p>Purchases are managed separately by each store. A purchase made on Google Play cannot be restored on iPhone or iPad, and a purchase made on the App Store cannot be restored on Android.</p>
+    </section>
+
+    <section id="restore-android" aria-labelledby="restore-android-heading">
+      <h2 id="restore-android-heading">Restore your purchase on Android</h2>
+      <p>If you reinstalled the app or moved to a new Android device:</p>
+      <ol>
+        <li>Make sure the Google Play Store app is signed in with the <strong>same Google account</strong> you used to buy Premium.</li>
+        <li>Make sure your device is connected to the internet.</li>
+        <li>Open Lumina Gates and tap any Premium item to open the Premium screen.</li>
+        <li>Tap <strong>Restore Purchases</strong>.</li>
+      </ol>
+      <p class="note">The app also checks your purchase with Google Play when it opens, so Premium may unlock without any action.</p>
+    </section>
+
+    <section id="restore-ios" aria-labelledby="restore-ios-heading">
+      <h2 id="restore-ios-heading">Restore your purchase on iPhone and iPad</h2>
+      <p>If you reinstalled the app or moved to a new iPhone or iPad:</p>
+      <ol>
+        <li>Make sure your device is signed in to the App Store with the <strong>same Apple Account</strong> you used to buy Premium. You can check this in <strong>Settings</strong> by tapping your name, then <strong>Media &amp; Purchases</strong>.</li>
+        <li>Make sure your device is connected to the internet.</li>
+        <li>Open Lumina Gates and tap any Premium item to open the Premium screen.</li>
+        <li>Tap <strong>Restore Purchases</strong>.</li>
+      </ol>
+      <p class="note">If in-app purchases are restricted on your device, allow them in <strong>Settings &gt; Screen Time &gt; Content &amp; Privacy Restrictions</strong> and try again.</p>
+    </section>
+
+    <section id="troubleshooting" aria-labelledby="troubleshooting-heading">
+      <h2 id="troubleshooting-heading">Troubleshooting</h2>
+      <h3>“No previous purchase was found”</h3>
+      <p>The store account on this device is not the one that made the purchase. Sign in with the account you used to buy Premium, then tap Restore Purchases again.</p>
+      <h3>Your payment is pending or waiting for approval</h3>
+      <p>Some payment methods, and purchases that need approval (for example, Ask to Buy on Apple devices), take time to complete. Premium unlocks once the store confirms the purchase.</p>
+      <h3>The store could not be reached</h3>
+      <p>Check your internet connection and try again. If the problem continues, email us at <a href="mailto:luminagates@gmail.com">luminagates@gmail.com</a>.</p>
+    </section>
+
+    <section id="refunds" aria-labelledby="refunds-heading">
+      <h2 id="refunds-heading">Refunds</h2>
+      <p>Refund requests are handled by the store where you made the purchase, under its own policies:</p>
+      <ul>
+        <li>Google Play: <a href="https://support.google.com/googleplay/answer/2479637">Request a refund on Google Play</a></li>
+        <li>App Store: <a href="https://reportaproblem.apple.com/">Report a problem with Apple</a></li>
+      </ul>
+      <p>You are also welcome to contact us by email.</p>
+    </section>
+
+    <section id="privacy" aria-labelledby="privacy-heading">
+      <h2 id="privacy-heading">Privacy</h2>
+      <p>Read how Lumina Gates handles information in our <a href="https://yossish56-droid.github.io/lumina-gates-privacy-policy/">Privacy Policy</a>.</p>
+    </section>
+
+    <section id="wellbeing" aria-labelledby="wellbeing-heading">
+      <h2 id="wellbeing-heading">A note on wellbeing</h2>
+      <p>Lumina Gates offers art, music and guided moments for relaxation, reflection and inspiration. It is not a medical device and does not diagnose, treat, cure or prevent any illness or condition. It is not a substitute for professional medical or mental-health care. If you have a health concern, please talk to a doctor or a qualified professional. In an emergency, contact your local emergency services.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Lumina Gates · <a href="mailto:luminagates@gmail.com">luminagates@gmail.com</a> · <a href="https://yossish56-droid.github.io/lumina-gates-privacy-policy/">Privacy Policy</a></p>
+  </footer>
+</div>
+</body>
+</html>
